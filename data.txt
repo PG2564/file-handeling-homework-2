@@ -1,0 +1,2 @@
+Python file handling is powerful.
+Advanced programs use clean structure.
